@@ -1,0 +1,87 @@
+CRÓNICAS DE LOS TRES REINOS
+Registro de migración a Phaser 3.90.0
+
+ORIGINAL
+Se unieron las tres partes del repositorio Eliiazz91/Reinos en el commit
+275c9af444d96b93d9ff449f79c4a8c30ff84539. El contenedor pasó la comprobación
+CRC de ZIP. Su SHA-256 figura en el README. La cabecera de Pocket Code
+nombra el proyecto V2.4.4; las partes de GitHub se llaman V245.
+
+AUDITORÍA ANTERIOR AL PORT
+39 escenas, 732 scripts declarados y 14.801 bloques declarados. Se
+resolvieron los destinos de escena y las referencias a variables, imágenes
+y sonidos usados. Se detectaron 34 IDs de bloque duplicados. El intérprete
+de Phaser usa el árbol de bloques, así que la ejecución no depende de esos
+IDs. Se respetó la desactivación de 24 scripts comentados, incluidos los
+scripts de toque puntuales de las flechas. El JSON de auditoría conserva
+el inventario y las cantidades por escena.
+
+FASE 1 · ESTABILIZADA
+- Convirtió escenas, variables, fórmulas, mensajes, disfraces, efectos,
+  músicas y diálogos a datos ejecutados sobre Phaser. Conservó los
+  recursos originales a 1560 × 720 y la progresión por seis regiones.
+- Centralizó el movimiento continuo en un integrador por cuadro. Los
+  controles responden al mantener pulsado y se liberan al soltar, perder
+  el foco o cancelar el toque. Se emplean las huellas de suelo del cofre
+  y del portal para colisión y la posición de los pies para profundidad.
+- Conservó las condiciones y costes de compras, edificios, talentos,
+  equipamiento, botín, batalla y mazmorra. Agrupó las escrituras de cada
+  acción en una transacción de guardado en el navegador.
+- Corrigió el espacio de los avisos inferiores del mapa, la incursión,
+  talentos, exploración y combate para despejar los controles.
+
+FASE 2 · AMPLIADA
+- Renovó portada, placas de maestría, mensajes e inspección del arsenal
+  con tipografía serif, trazo metálico y acentos por héroe. Conservó el
+  arte original de personajes, escenarios, enemigos y equipo.
+- Sumó impulso y respiración de sprites, polvo de pisadas, partículas
+  de impacto, daño flotante y acordes para maestrías y alijos. El
+  movimiento se anima a partir de imágenes fijas y efectos originales.
+- Añadió un cuarto escalón a cada árbol. Las tres maestrías modifican las
+  supremas. Cada maestría tiene tres rangos y requiere Academia 3,
+  talento de tercer escalón al rango 2 y dos puntos por compra.
+- Añadió un alijo por región, con recompensa única y guardada. Incorporó
+  inspección de los atributos de las 24 piezas y tres variantes de
+  enemigo para los combates intermedios de la Mazmorra de los Ecos,
+  con diferencias de armadura, emboscada y vitalidad.
+
+PRUEBAS REALES EN NAVEGADOR
+Se ejecutaron Phaser y sus recursos en Chromium con Playwright.
+Se recorrieron prólogo, presentación, tutorial, compras, requisitos de
+talentos, arsenal, recarga de partida, mapa bloqueado, cofre, portal,
+turnos de combate y rutas de mazmorra. El barrido de interfaz renderizó
+37 escenas accesibles y calculó superposiciones entre rótulos y
+controles en el estado de prueba. Inicializar y Cargar se ejecutaron
+durante las transiciones normales.
+
+PRUEBAS EMULADAS O CON ESTADO CONTROLADO
+Se emularon entrada táctil y resolución horizontal móvil dentro de
+Chromium. Se fijaron tiradas y estado de sala para cubrir ramas de
+mazmorra. Los prerrequisitos de maestrías se prepararon para probar la
+compra y su efecto sin avanzar toda la campaña. Las pruebas de Node.js
+comprobaron colisiones, fórmulas, guardado e inventario sin renderizar.
+
+LÍMITES
+El proyecto original se inspeccionó como archivo de Pocket Code. No se
+ejecutó en Pocket Code ni en un dispositivo Android físico. La versión
+entregada es web. Quedan fuera de la cobertura exhaustiva las
+combinaciones de botín, combate y progreso posibles en una campaña
+completa.
+
+RENOVACIÓN 2.5D · FASE 1 DEL ROADMAP
+- Una sola entidad Darius en las seis regiones. Proximidad del umbral
+  basada en pies, joystick analógico y acceso también por botón o E.
+- HUD renovado con retratos, emblemas, metal grabado y contadores.
+  El contador de pociones se centra debajo del botón de combate.
+- Niebla, luces, paralaje, sombras de contacto, transiciones, cámara
+  suave y animaciones de reposo, marcha, impacto, ataque y caída.
+- PWA con fuentes e iconos locales, recursos de escena en caché,
+  liberación de texturas al cambiar de pantalla y respaldo de guardado.
+- El ROADMAP guarda las fases 2 a 6. La sala de botín y el carrusel
+  de recompensas con rarezas corresponden a la fase 5.
+- Playwright verificó las seis entradas a batalla, el combate, la
+  retirada, las compras, el inventario, el guardado y la PWA. Algunos
+  casos prepararon posición, PV o tiradas para reproducir ramas.
+- El barrido de 37 pantallas registró cero cruces entre los rótulos
+  medidos y los controles. Se revisaron capturas en horizontal.
+- Se ejecutaron seis pruebas de Node.js. Android físico queda pendiente.
