@@ -1,0 +1,11 @@
+{
+  "browser": [
+    "Nueva partida, prólogo, presentación y tutorial completo",
+    "Compras, bloqueo por nivel, requisitos de talentos, arsenal y guardado tras recargar",
+    "Mapa bloqueado, cofre de apertura única, entrada animada al portal y tres turnos de combate",
+    "Incursión con evento de tesoro, avance de sala y encuentro final, con estado de encuentro inyectado",
+    "Movimiento continuo, liberación, colisión y profundidad en Chromium táctil emulado",
+    "Se renderizaron 37 escenas interactivas y se medieron sus controles y rótulos activos"
+  ],
+  "labelOverlapCandidates": []
+}

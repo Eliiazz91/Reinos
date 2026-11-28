@@ -1,0 +1,349 @@
+{
+  "scenes": {
+    "Inicio": [
+      3,
+      4,
+      4
+    ],
+    "Eldoria": [
+      11,
+      19,
+      108
+    ],
+    "Equipo": [
+      13,
+      20,
+      123
+    ],
+    "Talentos": [
+      21,
+      30,
+      115
+    ],
+    "Edificios": [
+      12,
+      17,
+      98
+    ],
+    "Explorar1": [
+      13,
+      32,
+      1673
+    ],
+    "Explorar2": [
+      13,
+      32,
+      1673
+    ],
+    "Explorar3": [
+      13,
+      32,
+      1673
+    ],
+    "Explorar4": [
+      13,
+      32,
+      1673
+    ],
+    "Explorar5": [
+      13,
+      32,
+      1673
+    ],
+    "Explorar6": [
+      13,
+      32,
+      1673
+    ],
+    "Batalla1": [
+      22,
+      43,
+      467
+    ],
+    "Batalla2": [
+      22,
+      43,
+      467
+    ],
+    "Batalla3": [
+      22,
+      43,
+      467
+    ],
+    "Batalla4": [
+      22,
+      43,
+      467
+    ],
+    "Batalla5": [
+      22,
+      43,
+      467
+    ],
+    "Batalla6": [
+      22,
+      43,
+      467
+    ],
+    "BatallaRoguelike": [
+      22,
+      43,
+      468
+    ],
+    "Victoria1": [
+      4,
+      4,
+      50
+    ],
+    "Victoria2": [
+      4,
+      4,
+      50
+    ],
+    "Victoria3": [
+      4,
+      4,
+      50
+    ],
+    "Victoria4": [
+      4,
+      4,
+      50
+    ],
+    "Victoria5": [
+      4,
+      4,
+      50
+    ],
+    "Victoria6": [
+      4,
+      4,
+      50
+    ],
+    "Mazmorra": [
+      6,
+      9,
+      98
+    ],
+    "VictoriaRoguelike": [
+      4,
+      5,
+      23
+    ],
+    "MazmorraResultado": [
+      4,
+      5,
+      18
+    ],
+    "Derrota": [
+      2,
+      2,
+      3
+    ],
+    "Final": [
+      2,
+      2,
+      2
+    ],
+    "Inicializar": [
+      1,
+      1,
+      57
+    ],
+    "Cargar": [
+      1,
+      1,
+      151
+    ],
+    "Prologo": [
+      2,
+      2,
+      2
+    ],
+    "Presentacion": [
+      3,
+      4,
+      4
+    ],
+    "Tutorial": [
+      17,
+      35,
+      186
+    ],
+    "TutorialFin": [
+      2,
+      2,
+      2
+    ],
+    "Mapa": [
+      10,
+      17,
+      52
+    ],
+    "Diario": [
+      5,
+      7,
+      8
+    ],
+    "Bolsa": [
+      5,
+      7,
+      17
+    ],
+    "Arsenal": [
+      26,
+      26,
+      122
+    ]
+  },
+  "types": {
+    "PlaceAtBrick": 425,
+    "SceneTransitionBrick": 72,
+    "SetVariableBrick": 7044,
+    "IfThenLogicBeginBrick": 4916,
+    "ShowTextColorSizeAlignmentBrick": 166,
+    "ForeverBrick": 105,
+    "SetLookByIndexBrick": 485,
+    "WaitBrick": 267,
+    "SceneStartBrick": 31,
+    "WriteVariableOnDeviceBrick": 326,
+    "HideBrick": 134,
+    "ShowBrick": 88,
+    "BroadcastBrick": 164,
+    "GlideToBrick": 190,
+    "PlaySoundBrick": 46,
+    "ReadVariableFromDeviceBrick": 54
+  },
+  "assets": {
+    "images": 384,
+    "sounds": 5
+  },
+  "variables": 87,
+  "extraMedia": {
+    "Batalla2/images/b5c3e4dcf8d6352694960ed8f2131b24.png": "69fa7ba158ad8a817fac3e06.png",
+    "Batalla2/images/0e800aa43d9e50a15b1dcc8b27bbc066.png": "ee6f0089473dc907ac17a26c.png",
+    "Batalla2/images/43e849537da2bedea53cba747ca75831.png": "ee20125cd03be8c722d46981.png",
+    "Batalla2/images/bb4302b5af314cf6c766b7f5793a55ed.png": "163fa33ad1f959756f6e27c6.png",
+    "Batalla2/images/c85b77e962f9ea52c30e92ba7a0ff549.png": "8329996fd92028d0f65e265b.png",
+    "Batalla2/images/d068929c776acc6ff0cc8df847dedf27.png": "da1216ae548cc53a48d2e720.png",
+    "Batalla2/images/9f07932c57ccb7d5a94459a685d75e42.png": "f8f13da899ba309b6036a4ba.png",
+    "Batalla2/images/4b0ea3e265b54798f7be61f57e0bbf27.png": "2baa24ec165a5c958701d6bf.png",
+    "Batalla2/images/8b8d381c361c2a4558c1f0685e7144a3.png": "897d2c11a82049f8b192bd13.png",
+    "Batalla2/images/9e2bad0388900fd53a90909ac5ef6766.png": "f160c9b77ac90d9e212dd684.png",
+    "Batalla2/images/e049126948f75e54fb58b9ba011815af.png": "b1906947ea0797cae54f6953.png",
+    "Batalla2/images/53c0726d5df0cb2aecc38567950febf3.png": "491ee1c12299966c823294c6.png",
+    "Batalla2/images/e95eba7f4d31eee764a2199bf5b84859.png": "9f401cb600678ed281cb2d74.png",
+    "Batalla2/images/ce863aff75f5e74c6e097efb0da952e9.png": "5f496abb924db73f2ff4f6d8.png",
+    "Talentos/images/0a02a28bef8f18d21328898120e24124.png": "7322088ac30cf2e92363c848.png",
+    "Talentos/images/cfff18c0c84b7aed65f8d96757a19711.png": "b8e6ad28de7d0bcc564a1ac6.png",
+    "Talentos/images/eec0f35cd48e1aa6e09915bd5128e823.png": "6b04a6d2960a23d68dadc1f3.png",
+    "Talentos/images/5e029d68330dfa112d4fe74edc0441b3.png": "ac41bd9d571c114d1f408775.png",
+    "Talentos/images/05aaafe70314bfadb3c57d04424cd0bc.png": "772e85a471f124c5be89891b.png",
+    "Talentos/images/0a2dcaefa24e6088dfc096fcc47a4cef.png": "734ce07683ea21d3e4274fbe.png",
+    "Talentos/images/b5e509a812a002826d765ffe72f38b08.png": "ed2b877a302aacc5768d2afd.png",
+    "Talentos/images/55079c603547ea94ef635b77a5b181d3.png": "e5c766f29eec1008656b80a1.png",
+    "Talentos/images/9392c2bb9f694d557ecfb57254f4edfd.png": "22ec34e12af75a4fb7816fc4.png",
+    "Talentos/images/f0cc3188e1da36cbf59b8f628a3e854c.png": "9bdfecd49afe71dab1905aab.png",
+    "BatallaRoguelike/images/b5c3e4dcf8d6352694960ed8f2131b24.png": "69fa7ba158ad8a817fac3e06.png",
+    "BatallaRoguelike/images/0e800aa43d9e50a15b1dcc8b27bbc066.png": "ee6f0089473dc907ac17a26c.png",
+    "BatallaRoguelike/images/43e849537da2bedea53cba747ca75831.png": "ee20125cd03be8c722d46981.png",
+    "BatallaRoguelike/images/bb4302b5af314cf6c766b7f5793a55ed.png": "163fa33ad1f959756f6e27c6.png",
+    "BatallaRoguelike/images/c85b77e962f9ea52c30e92ba7a0ff549.png": "8329996fd92028d0f65e265b.png",
+    "BatallaRoguelike/images/d068929c776acc6ff0cc8df847dedf27.png": "da1216ae548cc53a48d2e720.png",
+    "BatallaRoguelike/images/9f07932c57ccb7d5a94459a685d75e42.png": "f8f13da899ba309b6036a4ba.png",
+    "BatallaRoguelike/images/4b0ea3e265b54798f7be61f57e0bbf27.png": "2baa24ec165a5c958701d6bf.png",
+    "BatallaRoguelike/images/8b8d381c361c2a4558c1f0685e7144a3.png": "897d2c11a82049f8b192bd13.png",
+    "BatallaRoguelike/images/9e2bad0388900fd53a90909ac5ef6766.png": "f160c9b77ac90d9e212dd684.png",
+    "BatallaRoguelike/images/e049126948f75e54fb58b9ba011815af.png": "b1906947ea0797cae54f6953.png",
+    "BatallaRoguelike/images/53c0726d5df0cb2aecc38567950febf3.png": "491ee1c12299966c823294c6.png",
+    "BatallaRoguelike/images/e95eba7f4d31eee764a2199bf5b84859.png": "9f401cb600678ed281cb2d74.png",
+    "BatallaRoguelike/images/ce863aff75f5e74c6e097efb0da952e9.png": "5f496abb924db73f2ff4f6d8.png",
+    "Tutorial/images/c85b77e962f9ea52c30e92ba7a0ff549.png": "daa7b4f7adc92906b99ce8da.png",
+    "Tutorial/images/9f07932c57ccb7d5a94459a685d75e42.png": "006c1ef3bfdd78d6fd07becb.png",
+    "Tutorial/images/ce863aff75f5e74c6e097efb0da952e9.png": "5f496abb924db73f2ff4f6d8.png",
+    "Batalla3/images/b5c3e4dcf8d6352694960ed8f2131b24.png": "69fa7ba158ad8a817fac3e06.png",
+    "Batalla3/images/0e800aa43d9e50a15b1dcc8b27bbc066.png": "ee6f0089473dc907ac17a26c.png",
+    "Batalla3/images/43e849537da2bedea53cba747ca75831.png": "ee20125cd03be8c722d46981.png",
+    "Batalla3/images/bb4302b5af314cf6c766b7f5793a55ed.png": "163fa33ad1f959756f6e27c6.png",
+    "Batalla3/images/c85b77e962f9ea52c30e92ba7a0ff549.png": "8329996fd92028d0f65e265b.png",
+    "Batalla3/images/d068929c776acc6ff0cc8df847dedf27.png": "da1216ae548cc53a48d2e720.png",
+    "Batalla3/images/9f07932c57ccb7d5a94459a685d75e42.png": "f8f13da899ba309b6036a4ba.png",
+    "Batalla3/images/4b0ea3e265b54798f7be61f57e0bbf27.png": "2baa24ec165a5c958701d6bf.png",
+    "Batalla3/images/8b8d381c361c2a4558c1f0685e7144a3.png": "897d2c11a82049f8b192bd13.png",
+    "Batalla3/images/9e2bad0388900fd53a90909ac5ef6766.png": "f160c9b77ac90d9e212dd684.png",
+    "Batalla3/images/e049126948f75e54fb58b9ba011815af.png": "b1906947ea0797cae54f6953.png",
+    "Batalla3/images/53c0726d5df0cb2aecc38567950febf3.png": "491ee1c12299966c823294c6.png",
+    "Batalla3/images/e95eba7f4d31eee764a2199bf5b84859.png": "9f401cb600678ed281cb2d74.png",
+    "Batalla3/images/ce863aff75f5e74c6e097efb0da952e9.png": "5f496abb924db73f2ff4f6d8.png",
+    "Batalla1/images/b5c3e4dcf8d6352694960ed8f2131b24.png": "69fa7ba158ad8a817fac3e06.png",
+    "Batalla1/images/0e800aa43d9e50a15b1dcc8b27bbc066.png": "ee6f0089473dc907ac17a26c.png",
+    "Batalla1/images/43e849537da2bedea53cba747ca75831.png": "ee20125cd03be8c722d46981.png",
+    "Batalla1/images/bb4302b5af314cf6c766b7f5793a55ed.png": "163fa33ad1f959756f6e27c6.png",
+    "Batalla1/images/c85b77e962f9ea52c30e92ba7a0ff549.png": "8329996fd92028d0f65e265b.png",
+    "Batalla1/images/d068929c776acc6ff0cc8df847dedf27.png": "da1216ae548cc53a48d2e720.png",
+    "Batalla1/images/9f07932c57ccb7d5a94459a685d75e42.png": "f8f13da899ba309b6036a4ba.png",
+    "Batalla1/images/4b0ea3e265b54798f7be61f57e0bbf27.png": "2baa24ec165a5c958701d6bf.png",
+    "Batalla1/images/8b8d381c361c2a4558c1f0685e7144a3.png": "897d2c11a82049f8b192bd13.png",
+    "Batalla1/images/9e2bad0388900fd53a90909ac5ef6766.png": "f160c9b77ac90d9e212dd684.png",
+    "Batalla1/images/e049126948f75e54fb58b9ba011815af.png": "b1906947ea0797cae54f6953.png",
+    "Batalla1/images/53c0726d5df0cb2aecc38567950febf3.png": "491ee1c12299966c823294c6.png",
+    "Batalla1/images/e95eba7f4d31eee764a2199bf5b84859.png": "9f401cb600678ed281cb2d74.png",
+    "Batalla1/images/ce863aff75f5e74c6e097efb0da952e9.png": "5f496abb924db73f2ff4f6d8.png",
+    "Mazmorra/images/729db74639122aaecb51cc9ff877d81e.png": "0e6830e40593d08f13681234.png",
+    "Batalla4/images/b5c3e4dcf8d6352694960ed8f2131b24.png": "69fa7ba158ad8a817fac3e06.png",
+    "Batalla4/images/0e800aa43d9e50a15b1dcc8b27bbc066.png": "ee6f0089473dc907ac17a26c.png",
+    "Batalla4/images/43e849537da2bedea53cba747ca75831.png": "ee20125cd03be8c722d46981.png",
+    "Batalla4/images/bb4302b5af314cf6c766b7f5793a55ed.png": "163fa33ad1f959756f6e27c6.png",
+    "Batalla4/images/c85b77e962f9ea52c30e92ba7a0ff549.png": "8329996fd92028d0f65e265b.png",
+    "Batalla4/images/d068929c776acc6ff0cc8df847dedf27.png": "da1216ae548cc53a48d2e720.png",
+    "Batalla4/images/9f07932c57ccb7d5a94459a685d75e42.png": "f8f13da899ba309b6036a4ba.png",
+    "Batalla4/images/4b0ea3e265b54798f7be61f57e0bbf27.png": "2baa24ec165a5c958701d6bf.png",
+    "Batalla4/images/8b8d381c361c2a4558c1f0685e7144a3.png": "897d2c11a82049f8b192bd13.png",
+    "Batalla4/images/9e2bad0388900fd53a90909ac5ef6766.png": "f160c9b77ac90d9e212dd684.png",
+    "Batalla4/images/e049126948f75e54fb58b9ba011815af.png": "b1906947ea0797cae54f6953.png",
+    "Batalla4/images/53c0726d5df0cb2aecc38567950febf3.png": "491ee1c12299966c823294c6.png",
+    "Batalla4/images/e95eba7f4d31eee764a2199bf5b84859.png": "9f401cb600678ed281cb2d74.png",
+    "Batalla4/images/ce863aff75f5e74c6e097efb0da952e9.png": "5f496abb924db73f2ff4f6d8.png",
+    "Arsenal/images/b1428985a774ce3eaa9a4b041dd84503.png": "9a0971cf87c0b60c22912b8d.png",
+    "Batalla6/images/b5c3e4dcf8d6352694960ed8f2131b24.png": "69fa7ba158ad8a817fac3e06.png",
+    "Batalla6/images/0e800aa43d9e50a15b1dcc8b27bbc066.png": "ee6f0089473dc907ac17a26c.png",
+    "Batalla6/images/43e849537da2bedea53cba747ca75831.png": "ee20125cd03be8c722d46981.png",
+    "Batalla6/images/bb4302b5af314cf6c766b7f5793a55ed.png": "163fa33ad1f959756f6e27c6.png",
+    "Batalla6/images/c85b77e962f9ea52c30e92ba7a0ff549.png": "8329996fd92028d0f65e265b.png",
+    "Batalla6/images/d068929c776acc6ff0cc8df847dedf27.png": "da1216ae548cc53a48d2e720.png",
+    "Batalla6/images/9f07932c57ccb7d5a94459a685d75e42.png": "f8f13da899ba309b6036a4ba.png",
+    "Batalla6/images/4b0ea3e265b54798f7be61f57e0bbf27.png": "2baa24ec165a5c958701d6bf.png",
+    "Batalla6/images/8b8d381c361c2a4558c1f0685e7144a3.png": "897d2c11a82049f8b192bd13.png",
+    "Batalla6/images/9e2bad0388900fd53a90909ac5ef6766.png": "f160c9b77ac90d9e212dd684.png",
+    "Batalla6/images/e049126948f75e54fb58b9ba011815af.png": "b1906947ea0797cae54f6953.png",
+    "Batalla6/images/53c0726d5df0cb2aecc38567950febf3.png": "491ee1c12299966c823294c6.png",
+    "Batalla6/images/e95eba7f4d31eee764a2199bf5b84859.png": "9f401cb600678ed281cb2d74.png",
+    "Batalla6/images/ce863aff75f5e74c6e097efb0da952e9.png": "5f496abb924db73f2ff4f6d8.png",
+    "Equipo/images/260e8a9aa61d91fee2f15154e4f94e79.png": "2ff5ffeeb510e03fcd9a6720.png",
+    "Batalla5/images/b5c3e4dcf8d6352694960ed8f2131b24.png": "69fa7ba158ad8a817fac3e06.png",
+    "Batalla5/images/0e800aa43d9e50a15b1dcc8b27bbc066.png": "ee6f0089473dc907ac17a26c.png",
+    "Batalla5/images/43e849537da2bedea53cba747ca75831.png": "ee20125cd03be8c722d46981.png",
+    "Batalla5/images/bb4302b5af314cf6c766b7f5793a55ed.png": "163fa33ad1f959756f6e27c6.png",
+    "Batalla5/images/c85b77e962f9ea52c30e92ba7a0ff549.png": "8329996fd92028d0f65e265b.png",
+    "Batalla5/images/d068929c776acc6ff0cc8df847dedf27.png": "da1216ae548cc53a48d2e720.png",
+    "Batalla5/images/9f07932c57ccb7d5a94459a685d75e42.png": "f8f13da899ba309b6036a4ba.png",
+    "Batalla5/images/4b0ea3e265b54798f7be61f57e0bbf27.png": "2baa24ec165a5c958701d6bf.png",
+    "Batalla5/images/8b8d381c361c2a4558c1f0685e7144a3.png": "897d2c11a82049f8b192bd13.png",
+    "Batalla5/images/9e2bad0388900fd53a90909ac5ef6766.png": "f160c9b77ac90d9e212dd684.png",
+    "Batalla5/images/e049126948f75e54fb58b9ba011815af.png": "b1906947ea0797cae54f6953.png",
+    "Batalla5/images/53c0726d5df0cb2aecc38567950febf3.png": "491ee1c12299966c823294c6.png",
+    "Batalla5/images/e95eba7f4d31eee764a2199bf5b84859.png": "9f401cb600678ed281cb2d74.png",
+    "Batalla5/images/ce863aff75f5e74c6e097efb0da952e9.png": "5f496abb924db73f2ff4f6d8.png",
+    "Eldoria/images/f276e10d0664fb25c3636912fc4cda05.png": "716fd1fed0b320f53f03e297.png",
+    "Eldoria/images/63c9bb380ed9cd1459b81905131d67a8.png": "44764468e63d70f839c55e43.png",
+    "Eldoria/images/0f618538eabc0a6dffaa98c9452c9bcd.png": "a22f03968265655e56a7de01.png",
+    "Edificios/images/3173037839afb11036d5fe31cc4534d3.png": "e10fc50d3891a528510da7a1.png",
+    "Edificios/images/78ac7e6b2dc38218623d4d3d3d6a7c78.png": "474b4fa74e3443af10ac3925.png",
+    "Edificios/images/74f1ad42e33599e89ee6c55df8c28871.png": "72df8fd7bfbc54b8f541f515.png",
+    "Edificios/images/18be29c86911c766d234c8a62c75e139.png": "cfbc663678561d41487324d9.png"
+  },
+  "issues": [],
+  "readWithoutWrite": [],
+  "duplicateBrickIds": 34,
+  "omittedScripts": 24
+}

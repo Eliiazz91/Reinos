@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Crónicas de los Tres Reinos",
+  "short_name": "Tres Reinos",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#080f12",
+  "theme_color": "#142128",
+  "icons": [
+    { "src": "icons/cronicas-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/cronicas-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

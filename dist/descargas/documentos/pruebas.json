@@ -1,0 +1,19 @@
+{
+  "browser": [
+    "Nueva partida, prólogo, presentación y tutorial completo",
+    "Compras, bloqueo por nivel, requisitos de talentos, arsenal y guardado tras recargar",
+    "Mapa bloqueado, cofre de apertura única, entrada animada al portal y tres turnos de combate",
+    "Incursión con evento de tesoro, avance de sala y encuentro final, con estado de encuentro inyectado",
+    "Movimiento continuo, liberación, colisión y profundidad en Chromium táctil emulado",
+    "Colisión y profundidad del portal por ambos lados, con posición inicial inyectada",
+    "Portal activable desde arriba con joystick táctil en la sesión",
+    "Compra de maestría, persistencia y suprema con daño flotante; requisitos iniciales inyectados",
+    "Inspección de equipo, alijo alcanzado mediante movimiento y centinela con reducción de daño",
+    "Seis portales, tecla E y toque directo, caída animada y avance tras victoria; posiciones y PV preparados.",
+    "Se renderizaron 37 escenas interactivas y se medieron sus controles y rótulos activos"
+  ],
+  "labelOverlapCandidates": [],
+  "node": "6 pruebas aprobadas",
+  "pwa": "Subruta /Reinos/, importación y exportación de partida, recarga sin conexión en Chromium móvil emulado",
+  "limites": "Sin dispositivo Android físico. Las posiciones, los PV y algunas tiradas se prepararon para casos específicos."
+}
